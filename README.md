@@ -2,7 +2,7 @@
 
 IGL of EV (Exo Vanguard) Esports Team
 
-Working as a Community Manager on VALORANT at Riot Games
+Working as an Online Community Manager on VALORANT at Riot Games
 
 ⚡ Fun fact: 1000+ hrs playtime on VALORANT
 
